@@ -153,3 +153,6 @@ if [ -f ~/.nrfutil/share/nrfutil-completion/scripts/bash/setup.bash ]; then
     . ~/.nrfutil/share/nrfutil-completion/scripts/bash/setup.bash
 fi
 source /home/ander/.local/share/leaf/completions/leaf.bash
+
+# opencode
+export PATH=/home/ander/.opencode/bin:$PATH
