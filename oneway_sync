@@ -17,7 +17,7 @@ FILES=(
   ".config/helix/config.toml"
   ".config/helix/languages.toml"
   ".config/systemd/user"
-  ".config/ghostty"
+  ".config/ghostty/config.ghostty"
 )
 
 # Ignore patterns (rsync-style).
