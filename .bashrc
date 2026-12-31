@@ -148,4 +148,6 @@ alias find_copy='fzf | wl-copy'
 
 # alias for finding processes
 alias psfind='ps -eo user,pid,stat,command | fzf --exact -i -q'
+
+# leaf completions
 source /home/anle/.local/share/leaf/completions/leaf.bash
