@@ -132,17 +132,16 @@ export NVM_DIR="$HOME/.nvm"
 # pbcopy alias
 alias pbcopy='xclip -selection clipboard'
 
-# alias for opening fzf path
-alias find_open='hx $(fzf)'
-
-# alias for copying fzf path
-alias find_copy='fzf | wl-copy'
-
 # Lua LSP
 export PATH="$PATH:$HOME/lua-lsp/bin"
 
-# alias for finding processes
-alias psfind='ps -eo user,pid,stat,command | fzf --exact --ignore-case -q'
+# Load modular configs from ~/.bashrc.d
+if [ -d ~/.bashrc.d ]; then
+    for rc in ~/.bashrc.d/*.sh; do
+        [ -r "$rc" ] && . "$rc"
+    done
+    unset rc
+fi
 
 # cargo binary
 export PATH="$PATH:$HOME/.cargo/bin"

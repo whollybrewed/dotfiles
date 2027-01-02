@@ -73,13 +73,15 @@ window-decoration = server
 # Cursor
 # ---------------------------------------------------------------
 # Cursor shape: block, bar, or underline.
-cursor-style = block
+cursor-style = underline
 
 # Whether the cursor blinks.
 cursor-style-blink = true
 
 # Override the cursor color from the theme.
 cursor-color = #2e9e44
+
+shell-integration-features = no-cursor
 
 # ---------------------------------------------------------------
 # Behavior
@@ -100,7 +102,7 @@ mouse-hide-while-typing = false
 # Scroll speed multiplier. Lower = slower.
 # Newer versions take separate values for touchpads (precision)
 # and wheel clicks (discrete).
-mouse-scroll-multiplier = precision:0.5,discrete:0.5
+mouse-scroll-multiplier = precision:0.65,discrete:0.65
 
 # Ask for confirmation before closing a window or tab that still
 # has a running process.
