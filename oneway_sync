@@ -16,7 +16,8 @@ FILES=(
   ".vimrc"
   ".config/helix/config.toml"
   ".config/helix/languages.toml"
-  ".config/ghostty"
+  ".config/ghostty/config.ghostty"
+  ".bashrc.d/findany.sh"
 )
 
 # Ignore patterns (rsync-style).

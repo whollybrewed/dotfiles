@@ -132,6 +132,14 @@ export NVM_DIR="$HOME/.nvm"
 # pbcopy alias
 alias pbcopy='xclip -selection clipboard'
 
+# Load modular configs from ~/.bashrc.d
+if [ -d ~/.bashrc.d ]; then
+    for rc in ~/.bashrc.d/*.sh; do
+        [ -r "$rc" ] && . "$rc"
+    done
+    unset rc
+fi
+
 # nrfutil completion
 if [ -f ~/.nrfutil/share/nrfutil-completion/scripts/bash/setup.bash ]; then
     . ~/.nrfutil/share/nrfutil-completion/scripts/bash/setup.bash
@@ -139,15 +147,6 @@ fi
 
 # alias for IIK venv
 alias venv_active='source ~/ironside-integration-kit/.venv/bin/activate'
-
-# alias for opening fzf path
-alias find_open='hx $(fzf)'
-
-# alias for copying fzf path
-alias find_copy='fzf | wl-copy'
-
-# alias for finding processes
-alias psfind='ps -eo user,pid,stat,command | fzf --exact -i -q'
 
 # leaf completions
 source /home/anle/.local/share/leaf/completions/leaf.bash
